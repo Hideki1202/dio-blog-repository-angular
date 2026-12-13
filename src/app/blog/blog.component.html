@@ -1,0 +1,16 @@
+<app-menu-bar />
+<app-blog-title />
+
+<main class="grid">
+  <div class="left">
+    <app-big-card
+      [title]="featured.title"
+      [date]="featured.date"
+      [description]="featured.description ?? ''" />
+  </div>
+  <div class="right">
+    @for (post of posts; track post.title) {
+      <app-small-card [title]="post.title" [date]="post.date" />
+    }
+  </div>
+</main>
