@@ -1,0 +1,5 @@
+.big-card { position: relative; background: #0f0f0f; padding: 16px; height: 100%; box-sizing: border-box; }
+.image { height: 280px; background: linear-gradient(135deg, #3a2a55, #1b1b1b); background-size: cover; background-position: center; }
+.date { color: #6cc041; font-size: 11px; margin: 12px 0 4px; }
+h2 { color: #f2f2f2; font-size: 20px; margin: 0 0 8px; }
+.desc { color: #888; font-size: 13px; margin: 0 0 40px; }
